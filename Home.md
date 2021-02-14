@@ -12,7 +12,8 @@
 5. After you made sure everything is working fine, configure WireGuard to start automatically:
     - Uncomment/add WireGuard starting script `/etc/storage/wireguard/client.sh` in `/etc/storage/started_script.sh` or in `Customization` → `Scripts` → `Run After Router Started` in your router UI
     - Uncomment/add WireGuard traffic rules script `/etc/storage/wireguard/traffic_rules.sh` in `/etc/storage/post_iptables_script.sh` or in `Customization` → `Scripts` → `Run After Firewall Rules Restarted` in your router UI
-6. Restart router
+6. Save changes: `mtd_storage.sh save`
+7. Restart router
 
 
 
