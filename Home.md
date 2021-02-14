@@ -2,7 +2,7 @@
 1. Clone this repo: `git clone https://github.com/shvchk/padavan-wireguard-client.git`
 2. Edit `wireguard/conf.sh` to match your desired configuration
 3. Upload files to your router (to `/etc/storage`): `scp -r padavan-wireguard-client/* admin@192.168.1.1:/etc/storage`  
-  **CAUTION!** This will overwrite customization scripts that run after router is started (`started_script.sh`) and after firewall rules are restarted (`post_iptables_script.sh`), so if you have some modifications in these, save them before uploading or do not upload those files.
+  **CAUTION!** This will overwrite customization scripts that run after router is started (`started_script.sh`) and after firewall rules are restarted (`post_iptables_script.sh`), which is ok by default, but if you have some modifications in these, save them before uploading or do not upload those files.
 4. Test:
     - SSH into your router and start WireGuard client: `/etc/storage/wireguard/client.sh`
     - Check if internet is working fine from your devices
